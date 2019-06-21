@@ -1,0 +1,3 @@
+* Fieldcoin 
+* Landmaster
+* Lend-It
