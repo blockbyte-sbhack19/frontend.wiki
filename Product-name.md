@@ -1,3 +1,3 @@
-* Fieldcoin 
+* MySoil 
 * Landmaster
 * Lend-It
