@@ -23,6 +23,8 @@ Questions Business Case:
 - Key: How difficult is it to assess soil quality? How much trust/mistrust is in the ecosystem?
 
 Wo profits from our solution?
-- Direct: 
-- Indirect: Insurance will be 
-- Indirect: Incentive for to build up good soil (you will be rewarded for it)
+- Direct: facilitates lending for lender and leaser by fostering trust; you pay the "exact" amount for leasing
+- Indirect: Insurance will be cheaper (no farmer has leased crappy land overpriced -> less bankruptcy)
+- Indirect: hypothesis: more insurance sold, government does not have to jump in in cases of bankruptcy
+- Indirect for society: Higher incentive for to build up good soil (you will be rewarded for it) --> Less pesticides needed
+- Indirect for society: Food security: More land is being cultivated
