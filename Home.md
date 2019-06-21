@@ -23,4 +23,6 @@ Questions Business Case:
 - Key: How difficult is it to assess soil quality? How much trust/mistrust is in the ecosystem?
 
 Wo profits from our solution?
-- D
+- Direct: 
+- Indirect: Insurance will be 
+- Indirect: Incentive for to build up good soil (you will be rewarded for it)
