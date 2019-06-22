@@ -18,8 +18,9 @@ Realteilungsverbot --> keine weitere Zerstückelung der Agrarflächen erwünscht
 
 Questions Business Case:
 - Key: How important is high quality soil for crop yield? In terms of "how much increases the crop yield if soil is high quality? 
+Answer: 15%
 - Key: Which factors influence the quality of the soil? (aktuell: Tiere, Pestizide, Heavy Machines)
-- Key: How long back do you have an influence of the cultivation?
+- Key: How long back do you have an influence of the cultivation? (5 Jahre)
 - Key: How difficult is it to assess soil quality? How much trust/mistrust is in the ecosystem?
 
 Wo profits from our solution?
